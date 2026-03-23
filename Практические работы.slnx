@@ -1,0 +1,9 @@
+<Solution>
+  <Project Path="Calculator/Calculator.csproj" Id="624381c3-4b98-4763-a83b-6f4246f1418f" />
+  <Project Path="LibruaryApp/LibruaryApp.csproj" Id="ca482766-c91c-4f95-be3d-a2e9400078aa" />
+  <Project Path="Практическая работа №1.1/Практическая работа №1.1.csproj" Id="0a0c1993-5508-4318-a230-b145e91db17e" />
+  <Project Path="Практическая работа №1.2/Практическая работа №1.2.csproj" />
+  <Project Path="Практическая работа_Классы/Практическая работа_Классы.csproj" Id="46d85b2f-1e5d-4725-b102-0af7b1181099" />
+  <Project Path="Практическая работа_Коллекции_и_строки/Практическая работа_Коллекции_и_строки.csproj" Id="19fd02a8-99aa-4bc1-bf92-1d028b6d38aa" />
+  <Project Path="Практическая работа_Создание персонажа RPG/Практическая работа_Создание персонажа RPG.csproj" Id="fea3bb24-1613-482e-b843-98284e012dca" />
+</Solution>

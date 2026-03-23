@@ -1,0 +1,14 @@
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\bin\Debug\net10.0\Практическая работа №1.1.exe
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\bin\Debug\net10.0\Практическая работа №1.1.deps.json
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\bin\Debug\net10.0\Практическая работа №1.1.runtimeconfig.json
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\bin\Debug\net10.0\Практическая работа №1.1.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\bin\Debug\net10.0\Практическая работа №1.1.pdb
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.AssemblyInfoInputs.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.AssemblyInfo.cs
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.csproj.CoreCompileInputs.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\refint\Практическая работа №1.1.dll
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.pdb
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\Практическая работа №1.1.genruntimeconfig.cache
+C:\Users\1\OneDrive\Desktop\МДК.01.01\Практические работы\Практическая работа №1.1\obj\Debug\net10.0\ref\Практическая работа №1.1.dll

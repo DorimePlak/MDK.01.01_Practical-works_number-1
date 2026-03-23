@@ -1,0 +1,60 @@
+﻿<Window x:Class="Calculator.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Калькулятор" Height="420" Width="650"
+        ResizeMode="NoResize" WindowStartupLocation="CenterScreen" 
+        Background="#F8F8F8" KeyDown="Window_KeyDown">
+    <Grid Margin="15">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="*"/>
+            <ColumnDefinition Width="200"/>
+        </Grid.ColumnDefinitions>
+
+        <StackPanel Grid.Column="0" Margin="0,0,15,0">
+            <TextBlock Text="КАЛЬКУЛЯТОР" FontSize="18" FontWeight="ExtraBold" Margin="0,0,0,10"/>
+
+            <UniformGrid Columns="4" Height="25" Margin="0,0,0,10">
+                <Button x:Name="MCButton" Content="MC" Click="MemoryClear_Click" FontSize="10" Margin="1" Background="#EEEEEE"/>
+                <Button x:Name="MRButton" Content="MR" Click="MemoryRecall_Click" FontSize="10" Margin="1" Background="#EEEEEE"/>
+                <Button x:Name="MPlusButton" Content="M+" Click="MemoryAdd_Click" FontSize="10" Margin="1" Background="#EEEEEE"/>
+                <Button x:Name="MMinusButton" Content="M-" Click="MemorySub_Click" FontSize="10" Margin="1" Background="#EEEEEE"/>
+            </UniformGrid>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="Auto"/>
+                </Grid.ColumnDefinitions>
+
+                <StackPanel Grid.Column="0" Margin="0,0,10,0">
+                    <TextBlock Text="Число 1 / Основание / Корень / Память:" FontSize="11" Foreground="Gray"/>
+                    <TextBox x:Name="FirstNumberTextBox" Height="32" Margin="0,0,0,10" TextChanged="Input_TextChanged" VerticalContentAlignment="Center"/>
+
+                    <TextBlock Text="Число 2 / Степень / Процент:" FontSize="11" Foreground="Gray"/>
+                    <TextBox x:Name="SecondNumberTextBox" Height="32" Margin="0,0,0,10" TextChanged="Input_TextChanged" VerticalContentAlignment="Center"/>
+
+                    <TextBlock Text="Результат:" FontWeight="Bold" Margin="0,5,0,5"/>
+                    <TextBox x:Name="ResultTextBox" Height="45" FontSize="20" FontWeight="Bold" IsReadOnly="True" Background="#E8F5E9" VerticalContentAlignment="Center"/>
+                </StackPanel>
+
+                <UniformGrid Grid.Column="1" Columns="2" Width="110" VerticalAlignment="Top">
+                    <Button x:Name="AddButton" Content="+" Height="32" Margin="2" Click="AddButton_Click" IsEnabled="False" Background="#E3F2FD"/>
+                    <Button x:Name="SubtractButton" Content="−" Height="32" Margin="2" Click="SubtractButton_Click" IsEnabled="False" Background="#FCE4EC"/>
+                    <Button x:Name="MultiplyButton" Content="×" Height="32" Margin="2" Click="MultiplyButton_Click" IsEnabled="False" Background="#FFF3E0"/>
+                    <Button x:Name="DivideButton" Content="÷" Height="32" Margin="2" Click="DivideButton_Click" IsEnabled="False" Background="#F1F8E9"/>
+                    <Button x:Name="PowerButton" Content="xʸ" Height="32" Margin="2" Click="PowerButton_Click" IsEnabled="False" Background="#F3E5F5"/>
+                    <Button x:Name="RootButton" Content="√" Height="32" Margin="2" Click="RootButton_Click" IsEnabled="False" Background="#E0F7FA"/>
+                    <Button x:Name="PercentButton" Content="%" Height="32" Margin="2" Click="PercentButton_Click" IsEnabled="False" Background="#FFF9C4" Grid.ColumnSpan="2"/>
+                </UniformGrid>
+            </Grid>
+
+            <Button Content="Очистить всё" Height="30" Margin="0,15,0,0" Click="ClearButton_Click"/>
+        </StackPanel>
+
+        <StackPanel Grid.Column="1">
+            <TextBlock Text="История" FontSize="11" FontWeight="Bold" Foreground="#666" Margin="0,0,0,5"/>
+            <ListBox x:Name="HistoryListBox" Height="285" Background="White" BorderBrush="#DDD" FontSize="11"/>
+            <Button Content="Очистить историю" Margin="0,5,0,0" Click="ClearHistory_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

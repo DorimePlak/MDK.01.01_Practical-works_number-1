@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v10.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v10.0": {
+      "Практическая работа_Создание персонажа RPG/1.0.0": {
+        "runtime": {
+          "Практическая работа_Создание персонажа RPG.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "Практическая работа_Создание персонажа RPG/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
